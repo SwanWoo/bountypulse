@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+state/
+alerts/
+bountypulse/data/
+reports/expensify_*.json
+.DS_Store

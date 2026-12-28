@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BountyPulse — Anti-Spam Open-Source Bounty Radar</title>
+  <meta name="description" content="Real-time, anti-spam open-source bounty radar. Filter out mirror spam and fake proposals. Get 60-second sniper alerts for verified GitHub, Expensify, and Superteam bounties." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#">
+        <span class="brand-dot"></span>
+        <span>BountyPulse</span>
+        <span class="badge-live">LIVE</span>
+      </a>
+      <nav class="nav">
+        <a href="#feed">Live Feed</a>
+        <a href="#why">Anti-Spam Engine</a>
+        <a href="#pricing">Pro Sniper ($19/mo)</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="#pricing">Get 60s Alerts</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="pill">Algora Bounties shut down · 90% of GitHub bounty search is now mirror spam</div>
+        <h1>Find <span class="accent">real, funded</span> open-source bounties before the 60-second bot rush.</h1>
+        <p class="hero-sub">
+          BountyPulse scans GitHub, Expensify Help Wanted, and Superteam Earn every 30 seconds — stripping out fake
+          <code>[Bounty Proposal]</code> issues and mirror boards, and ranking every live bounty by
+          <strong>Expected Value (EV = Payout / Competition)</strong>.
+        </p>
+
+        <div class="stats-grid" id="stats-grid">
+          <div class="stat-card">
+            <span class="stat-label">Verified Live Pool</span>
+            <strong class="stat-value" id="stat-pool">$—</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Vetted Bounties</span>
+            <strong class="stat-value" id="stat-count">—</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Spam / Mirrors Blocked</span>
+            <strong class="stat-value stat-warn" id="stat-spam">—</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Last Verified Sync</span>
+            <strong class="stat-value stat-mono" id="stat-updated">—</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="feed" class="feed-section">
+      <div class="container">
+        <div class="controls">
+          <input id="search-input" type="search" placeholder="Search repo, skill, or title (e.g. TypeScript, Solana, Expensify)..." />
+          <select id="source-filter">
+            <option value="all">All Sources</option>
+            <option value="GitHub">GitHub</option>
+            <option value="Superteam Earn">Superteam Earn</option>
+          </select>
+          <select id="min-amount-filter">
+            <option value="0">Any Payout</option>
+            <option value="100">$100+</option>
+            <option value="250">$250+</option>
+            <option value="500">$500+</option>
+            <option value="1000">$1,000+</option>
+          </select>
+          <label class="checkbox-pill">
+            <input type="checkbox" id="verified-only" checked />
+            <span>Verified Payouts Only</span>
+          </label>
+        </div>
+
+        <div class="table-wrap">
+          <table class="bounty-table">
+            <thead>
+              <tr>
+                <th>Bounty</th>
+                <th>EV / Entry</th>
+                <th>Source &amp; Repo</th>
+                <th>Title &amp; Signals</th>
+                <th>Competition</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="bounty-tbody">
+              <tr><td colspan="6" class="loading-cell">Loading live vetted bounties...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="why-section">
+      <div class="container">
+        <h2>Why developers miss 95% of real bounties</h2>
+        <div class="why-grid">
+          <article class="why-card">
+            <div class="why-num">01</div>
+            <h3>Author &amp; Bot Verification</h3>
+            <p>We verify <code>author_association</code>, official funding labels, and sponsor verification status — killing external <code>[Bounty Proposal]</code> bait and clone boards automatically.</p>
+          </article>
+          <article class="why-card">
+            <div class="why-num">02</div>
+            <h3>True Competition &amp; EV Scoring</h3>
+            <p>A $250 bounty with 150 comments has $1.60 EV. A $250 Expensify issue at 0 comments has $125+ EV. We compute real-time open PRs, submissions, and comment velocity.</p>
+          </article>
+          <article class="why-card">
+            <div class="why-num">03</div>
+            <h3>Sub-60s Sniper Alerts</h3>
+            <p>First-come-first-served repos like Expensify hire the first clean proposal. Pro Sniper pushes Discord, Telegram, or Webhook alerts within 30 seconds of label creation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="pricing-section">
+      <div class="container">
+        <div class="pricing-grid">
+          <div class="price-card">
+            <div class="price-tier">Free Feed</div>
+            <div class="price-amount">$0<span>/mo</span></div>
+            <p class="price-desc">Daily vetted bounty digest for browsing open-source opportunities.</p>
+            <ul class="price-list">
+              <li>Daily anti-spam bounty table</li>
+              <li>EV &amp; competition badges</li>
+              <li>GitHub + Superteam Earn coverage</li>
+            </ul>
+            <a href="#feed" class="btn btn-secondary">Browse Live Feed</a>
+          </div>
+
+          <div class="price-card price-card-pro">
+            <div class="price-tier">Pro Sniper <span class="badge-pro">EARLY ACCESS</span></div>
+            <div class="price-amount">$19<span>/mo</span></div>
+            <p class="price-desc">Win ONE $250 bounty and Pro pays for itself for an entire year.</p>
+            <ul class="price-list">
+              <li><strong>30-second</strong> Expensify &amp; GitHub sniper alerts</li>
+              <li>Discord, Telegram, Email &amp; Webhook delivery</li>
+              <li>Auto-generated root-cause brief &amp; proposal scaffold</li>
+              <li>Custom language, star count &amp; min-payout filters</li>
+            </ul>
+
+            <form id="subscribe-form" class="subscribe-form">
+              <input id="sub-email" type="email" required placeholder="you@domain.com" />
+              <input id="sub-stack" type="text" placeholder="Preferred stack (e.g. TypeScript, Python, Rust)" />
+              <button type="submit" class="btn btn-primary" id="sub-btn">Join Pro Sniper ($19/mo)</button>
+              <p id="sub-status" class="sub-status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>BountyPulse · Built for real open-source earners</span>
+      <span>Powered by live GitHub &amp; Superteam Earn verification</span>
+    </div>
+  </footer>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

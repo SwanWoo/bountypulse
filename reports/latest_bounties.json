@@ -1,0 +1,335 @@
+[
+  {
+    "repo": "Expensify/App",
+    "number": 111377,
+    "title": "[$250] Bill - Creating a bill offline from Spend does not show the pending bill in the Bills list",
+    "url": "https://github.com/Expensify/App/issues/111377",
+    "amount_usd": 250.0,
+    "repo_stars": 5165,
+    "language": "TypeScript",
+    "created_at": "2026-12-28",
+    "updated_at": "2026-12-28",
+    "comments_count": 39,
+    "assignees_count": 1,
+    "linked_open_prs": 0,
+    "labels": [
+      "External",
+      "Engineering",
+      "Daily",
+      "Help Wanted"
+    ],
+    "signals": [
+      "expensify"
+    ],
+    "roi_score": -13.82,
+    "age_days": 0.0
+  },
+  {
+    "repo": "Ikalus1988/MisakaNet",
+    "number": 4465,
+    "title": "[Question] Codex 0.166.0 reports clamping SessionEnd hook timeout to 3 seconds for deja-vu",
+    "url": "https://github.com/Ikalus1988/MisakaNet/issues/4465",
+    "amount_usd": 100.0,
+    "repo_stars": 549,
+    "language": "Python",
+    "created_at": "2026-11-04",
+    "updated_at": "2026-12-28",
+    "comments_count": 65,
+    "assignees_count": 0,
+    "linked_open_prs": 0,
+    "labels": [
+      "question",
+      "intake",
+      "mcp-intake",
+      "priority:medium",
+      "type:question"
+    ],
+    "signals": [
+      "opire"
+    ],
+    "roi_score": -78.15,
+    "age_days": 0.2
+  },
+  {
+    "repo": "Expensify/App",
+    "number": 110658,
+    "title": "[$250] Android & iOS - Report - Creating an expense from a report creates duplicates",
+    "url": "https://github.com/Expensify/App/issues/110658",
+    "amount_usd": 250.0,
+    "repo_stars": 5165,
+    "language": "TypeScript",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-28",
+    "comments_count": 103,
+    "assignees_count": 1,
+    "linked_open_prs": 0,
+    "labels": [
+      "External",
+      "Daily",
+      "Help Wanted",
+      "Bug"
+    ],
+    "signals": [
+      "expensify"
+    ],
+    "roi_score": -173.89,
+    "age_days": 0.2
+  },
+  {
+    "repo": "Expensify/App",
+    "number": 106782,
+    "title": "[$250] Web - App does not goes through the sign on page after press Invalidate",
+    "url": "https://github.com/Expensify/App/issues/106782",
+    "amount_usd": 250.0,
+    "repo_stars": 5165,
+    "language": "TypeScript",
+    "created_at": "2026-11-12",
+    "updated_at": "2026-12-28",
+    "comments_count": 138,
+    "assignees_count": 2,
+    "linked_open_prs": 0,
+    "labels": [
+      "External",
+      "Daily",
+      "Help Wanted",
+      "Bug"
+    ],
+    "signals": [
+      "expensify"
+    ],
+    "roi_score": -296.6,
+    "age_days": 0.8
+  },
+  {
+    "repo": "Expensify/App",
+    "number": 110350,
+    "title": "[$250] Concierge- There are no legends on the horizontal bar charts",
+    "url": "https://github.com/Expensify/App/issues/110350",
+    "amount_usd": 250.0,
+    "repo_stars": 5165,
+    "language": "TypeScript",
+    "created_at": "2026-12-17",
+    "updated_at": "2026-12-28",
+    "comments_count": 147,
+    "assignees_count": 2,
+    "linked_open_prs": 0,
+    "labels": [
+      "External",
+      "Daily",
+      "Help Wanted",
+      "Overdue",
+      "Bug"
+    ],
+    "signals": [
+      "expensify"
+    ],
+    "roi_score": -318.96,
+    "age_days": 0.4
+  },
+  {
+    "repo": "SecureBananaLabs/bug-bounty",
+    "number": 1735,
+    "title": "Bug: Rate limiter should count malformed JSON before body parsing",
+    "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/1735",
+    "amount_usd": 430.0,
+    "repo_stars": 347,
+    "language": "JavaScript",
+    "created_at": "2026-05-29",
+    "updated_at": "2026-12-20",
+    "comments_count": 7,
+    "assignees_count": 0,
+    "linked_open_prs": 17,
+    "labels": [
+      "bug",
+      "good first issue",
+      "help wanted",
+      "bug bounty",
+      "AI agent friendly",
+      "bounty",
+      "💎 Bounty",
+      "$430"
+    ],
+    "signals": [
+      "direct-label"
+    ],
+    "roi_score": -391.78,
+    "age_days": 8.4
+  },
+  {
+    "repo": "Expensify/App",
+    "number": 103875,
+    "title": "[$250] Pressing Delete while selecting text inside a composer duplicates the content instead of clearing it.",
+    "url": "https://github.com/Expensify/App/issues/103875",
+    "amount_usd": 250.0,
+    "repo_stars": 5165,
+    "language": "TypeScript",
+    "created_at": "2026-10-13",
+    "updated_at": "2026-12-28",
+    "comments_count": 255,
+    "assignees_count": 1,
+    "linked_open_prs": 0,
+    "labels": [
+      "External",
+      "Daily",
+      "Needs Reproduction",
+      "Help Wanted",
+      "Overdue",
+      "Bug"
+    ],
+    "signals": [
+      "expensify"
+    ],
+    "roi_score": -553.85,
+    "age_days": 0.1
+  },
+  {
+    "repo": "microg/GmsCore",
+    "number": 2843,
+    "title": "[BOUNTY] WearOS Support [$2340]",
+    "url": "https://github.com/microg/GmsCore/issues/2843",
+    "amount_usd": 2340.0,
+    "repo_stars": 16026,
+    "language": "Java",
+    "created_at": "2025-03-31",
+    "updated_at": "2026-12-28",
+    "comments_count": 222,
+    "assignees_count": 0,
+    "linked_open_prs": 22,
+    "labels": [
+      "enhancement",
+      "bounty"
+    ],
+    "signals": [
+      "algora/bot"
+    ],
+    "roi_score": -769.2,
+    "age_days": 0.1
+  },
+  {
+    "repo": "Expensify/App",
+    "number": 102630,
+    "title": "[$250] Web - Profile - State URL parameter does not override the existing State value",
+    "url": "https://github.com/Expensify/App/issues/102630",
+    "amount_usd": 250.0,
+    "repo_stars": 5165,
+    "language": "TypeScript",
+    "created_at": "2026-09-30",
+    "updated_at": "2026-12-28",
+    "comments_count": 350,
+    "assignees_count": 1,
+    "linked_open_prs": 0,
+    "labels": [
+      "External",
+      "Weekly",
+      "Help Wanted",
+      "Bug"
+    ],
+    "signals": [
+      "expensify"
+    ],
+    "roi_score": -791.35,
+    "age_days": 0.1
+  },
+  {
+    "repo": "Spectral-Finance/lux",
+    "number": 99,
+    "title": "LLM Provider Abstraction Layer $600",
+    "url": "https://github.com/Spectral-Finance/lux/issues/99",
+    "amount_usd": 600.0,
+    "repo_stars": 142,
+    "language": "Elixir",
+    "created_at": "2025-02-25",
+    "updated_at": "2026-12-28",
+    "comments_count": 68,
+    "assignees_count": 0,
+    "linked_open_prs": 33,
+    "labels": [
+      "enhancement",
+      "bounty",
+      "llm"
+    ],
+    "signals": [
+      "direct-label"
+    ],
+    "roi_score": -997.82,
+    "age_days": 0.9
+  },
+  {
+    "repo": "arakoodev/EdgeChains",
+    "number": 290,
+    "title": "BOUNTY: integrate AWS Comprehend as a utility to redact data",
+    "url": "https://github.com/arakoodev/EdgeChains/issues/290",
+    "amount_usd": 50.0,
+    "repo_stars": 436,
+    "language": "JavaScript",
+    "created_at": "2023-12-03",
+    "updated_at": "2026-12-23",
+    "comments_count": 147,
+    "assignees_count": 0,
+    "linked_open_prs": 95,
+    "labels": [
+      "💎 Bounty",
+      "$50"
+    ],
+    "signals": [
+      "direct-label"
+    ],
+    "roi_score": -3146.28,
+    "age_days": 5.4
+  },
+  {
+    "repo": "SecureBananaLabs/bug-bounty",
+    "number": 76,
+    "title": "Technical Poem Generation and Content Creation",
+    "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/76",
+    "amount_usd": 430.0,
+    "repo_stars": 347,
+    "language": "JavaScript",
+    "created_at": "2026-05-17",
+    "updated_at": "2026-12-21",
+    "comments_count": 268,
+    "assignees_count": 0,
+    "linked_open_prs": 264,
+    "labels": [
+      "good first issue",
+      "bug bounty",
+      "AI agent friendly",
+      "bounty",
+      "💎 Bounty",
+      "$430"
+    ],
+    "signals": [
+      "algora/bot"
+    ],
+    "roi_score": -8454.04,
+    "age_days": 7.7
+  },
+  {
+    "repo": "SecureBananaLabs/bug-bounty",
+    "number": 80,
+    "title": "Pixel Art Creation with high Creative Thinking",
+    "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/80",
+    "amount_usd": 780.0,
+    "repo_stars": 347,
+    "language": "JavaScript",
+    "created_at": "2026-05-17",
+    "updated_at": "2026-12-21",
+    "comments_count": 493,
+    "assignees_count": 0,
+    "linked_open_prs": 347,
+    "labels": [
+      "good first issue",
+      "help wanted",
+      "bug bounty",
+      "AI agent friendly",
+      "bounty",
+      "💎 Bounty",
+      "$780"
+    ],
+    "signals": [
+      "algora/bot"
+    ],
+    "roi_score": -11451.45,
+    "age_days": 7.7
+  }
+]

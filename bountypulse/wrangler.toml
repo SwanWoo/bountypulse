@@ -1,0 +1,8 @@
+name = "bountypulse"
+pages_build_output_dir = "public"
+compatibility_date = "2026-12-01"
+
+[vars]
+# Set your public PayPal Subscription / Checkout URL (or Stripe/LemonSqueezy link) in Cloudflare Pages -> Settings -> Environment variables:
+# CHECKOUT_URL = "https://www.paypal.com/webapps/billing/plans/subscribe?plan_id=YOUR_PLAN_ID"
+# LEAD_WEBHOOK_URL = "https://discord.com/api/webhooks/..."

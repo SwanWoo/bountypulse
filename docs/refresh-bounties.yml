@@ -1,0 +1,31 @@
+name: Refresh BountyPulse Feed
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run anti-spam bounty aggregator
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 bountypulse/pipeline/fetch_bounties.py
+      - name: Commit updated feed if changed
+        run: |
+          git config user.name "bountypulse-bot"
+          git config user.email "bot@bountypulse.local"
+          git add bountypulse/public/data/bounties.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(feed): refresh vetted bounties"
+            git push
+          fi

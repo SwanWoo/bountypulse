@@ -1,0 +1,247 @@
+{
+  "generated_at": "2026-12-28T23:39:49.095844+00:00",
+  "stats": {
+    "active_count": 11,
+    "verified_count": 8,
+    "total_pool_usd": 9680.0,
+    "spam_filtered_count": 89,
+    "sources": [
+      "GitHub Verified",
+      "Expensify Help Wanted",
+      "Superteam Earn"
+    ]
+  },
+  "bounties": [
+    {
+      "id": "superteam-07b4c3c6-2bc8-4848-aa9f-f6c3668c53f4",
+      "source": "Superteam Earn",
+      "org": "Superteam Ukraine",
+      "title": "AI in Action: Share Your Workflows, Strategies & Setups",
+      "amount_usd": 750.0,
+      "token": "USDG",
+      "language": "Solana / Web3",
+      "competition_count": 23,
+      "competition_label": "23 submissions",
+      "ev_usd": 31.2,
+      "verified_payout": true,
+      "is_fresh": true,
+      "updated_at": "2026-12-31",
+      "deadline_days": 2.9,
+      "url": "https://earn.superteam.fun/listing/ai-in-action-share-your-workflows-strategies-and-setups",
+      "tags": [
+        "bounty",
+        "Verified Sponsor"
+      ]
+    },
+    {
+      "id": "gh-Expensify-App-111377",
+      "source": "GitHub",
+      "org": "Expensify/App",
+      "title": "[$250] Bill - Creating a bill offline from Spend does not show the pending bill in the Bills list",
+      "amount_usd": 250.0,
+      "token": "USD",
+      "language": "TypeScript",
+      "competition_count": 39,
+      "competition_label": "39 comments",
+      "ev_usd": 17.9,
+      "verified_payout": true,
+      "is_fresh": false,
+      "updated_at": "2026-12-28",
+      "deadline_days": null,
+      "url": "https://github.com/Expensify/App/issues/111377",
+      "tags": [
+        "expensify",
+        "★ 5,165"
+      ]
+    },
+    {
+      "id": "gh-Expensify-App-110658",
+      "source": "GitHub",
+      "org": "Expensify/App",
+      "title": "[$250] Android & iOS - Report - Creating an expense from a report creates duplicates",
+      "amount_usd": 250.0,
+      "token": "USD",
+      "language": "TypeScript",
+      "competition_count": 103,
+      "competition_label": "103 comments",
+      "ev_usd": 7.1,
+      "verified_payout": true,
+      "is_fresh": false,
+      "updated_at": "2026-12-28",
+      "deadline_days": null,
+      "url": "https://github.com/Expensify/App/issues/110658",
+      "tags": [
+        "expensify",
+        "★ 5,165"
+      ]
+    },
+    {
+      "id": "gh-Expensify-App-106782",
+      "source": "GitHub",
+      "org": "Expensify/App",
+      "title": "[$250] Web - App does not goes through the sign on page after press Invalidate",
+      "amount_usd": 250.0,
+      "token": "USD",
+      "language": "TypeScript",
+      "competition_count": 138,
+      "competition_label": "138 comments",
+      "ev_usd": 5.3,
+      "verified_payout": true,
+      "is_fresh": false,
+      "updated_at": "2026-12-28",
+      "deadline_days": null,
+      "url": "https://github.com/Expensify/App/issues/106782",
+      "tags": [
+        "expensify",
+        "★ 5,165"
+      ]
+    },
+    {
+      "id": "gh-Expensify-App-110350",
+      "source": "GitHub",
+      "org": "Expensify/App",
+      "title": "[$250] Concierge- There are no legends on the horizontal bar charts",
+      "amount_usd": 250.0,
+      "token": "USD",
+      "language": "TypeScript",
+      "competition_count": 147,
+      "competition_label": "147 comments",
+      "ev_usd": 5.0,
+      "verified_payout": true,
+      "is_fresh": false,
+      "updated_at": "2026-12-28",
+      "deadline_days": null,
+      "url": "https://github.com/Expensify/App/issues/110350",
+      "tags": [
+        "expensify",
+        "★ 5,165"
+      ]
+    },
+    {
+      "id": "superteam-5457fede-a7b9-4a35-9f46-f46b7f870fce",
+      "source": "Superteam Earn",
+      "org": "Superteam Vietnam",
+      "title": "Build Station: Winter Challenge | Race Updates",
+      "amount_usd": 1000.0,
+      "token": "USDC",
+      "language": "Solana / Web3",
+      "competition_count": 222,
+      "competition_label": "222 submissions",
+      "ev_usd": 4.5,
+      "verified_payout": true,
+      "is_fresh": false,
+      "updated_at": "2027-01-19",
+      "deadline_days": 21.7,
+      "url": "https://earn.superteam.fun/listing/build-station-winter-challenge-race-updates",
+      "tags": [
+        "bounty",
+        "Verified Sponsor"
+      ]
+    },
+    {
+      "id": "gh-Expensify-App-103875",
+      "source": "GitHub",
+      "org": "Expensify/App",
+      "title": "[$250] Pressing Delete while selecting text inside a composer duplicates the content instead of clearing it.",
+      "amount_usd": 250.0,
+      "token": "USD",
+      "language": "TypeScript",
+      "competition_count": 255,
+      "competition_label": "255 comments",
+      "ev_usd": 2.9,
+      "verified_payout": true,
+      "is_fresh": false,
+      "updated_at": "2026-12-28",
+      "deadline_days": null,
+      "url": "https://github.com/Expensify/App/issues/103875",
+      "tags": [
+        "expensify",
+        "★ 5,165"
+      ]
+    },
+    {
+      "id": "gh-Expensify-App-102630",
+      "source": "GitHub",
+      "org": "Expensify/App",
+      "title": "[$250] Web - Profile - State URL parameter does not override the existing State value",
+      "amount_usd": 250.0,
+      "token": "USD",
+      "language": "TypeScript",
+      "competition_count": 350,
+      "competition_label": "350 comments",
+      "ev_usd": 2.1,
+      "verified_payout": true,
+      "is_fresh": false,
+      "updated_at": "2026-12-28",
+      "deadline_days": null,
+      "url": "https://github.com/Expensify/App/issues/102630",
+      "tags": [
+        "expensify",
+        "★ 5,165"
+      ]
+    },
+    {
+      "id": "superteam-6506004c-0442-4233-8af1-cf5e26919d71",
+      "source": "Superteam Earn",
+      "org": "MultiHopper",
+      "title": "MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share",
+      "amount_usd": 5000.0,
+      "token": "USDC",
+      "language": "Solana / Web3",
+      "competition_count": 127,
+      "competition_label": "127 submissions",
+      "ev_usd": 39.1,
+      "verified_payout": false,
+      "is_fresh": false,
+      "updated_at": "2027-01-11",
+      "deadline_days": 13.9,
+      "url": "https://earn.superteam.fun/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
+      "tags": [
+        "bounty",
+        "Community"
+      ]
+    },
+    {
+      "id": "gh-SecureBananaLabs-bug-bounty-1735",
+      "source": "GitHub",
+      "org": "SecureBananaLabs/bug-bounty",
+      "title": "Bug: Rate limiter should count malformed JSON before body parsing",
+      "amount_usd": 430.0,
+      "token": "USD",
+      "language": "JavaScript",
+      "competition_count": 17,
+      "competition_label": "17 open PRs · 7 comments",
+      "ev_usd": 22.6,
+      "verified_payout": false,
+      "is_fresh": false,
+      "updated_at": "2026-12-20",
+      "deadline_days": null,
+      "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/1735",
+      "tags": [
+        "direct-label",
+        "★ 347"
+      ]
+    },
+    {
+      "id": "superteam-6140795e-615e-4398-a7dd-32cd19f54860",
+      "source": "Superteam Earn",
+      "org": "TokenPocket_TP",
+      "title": "TokenPocket Holiday Creator Challenge 🎁",
+      "amount_usd": 1000.0,
+      "token": "USDC",
+      "language": "Solana / Web3",
+      "competition_count": 879,
+      "competition_label": "879 submissions",
+      "ev_usd": 1.1,
+      "verified_payout": false,
+      "is_fresh": false,
+      "updated_at": "2027-01-04",
+      "deadline_days": 6.7,
+      "url": "https://earn.superteam.fun/listing/tokenpocket-holiday-creator-challenge",
+      "tags": [
+        "bounty",
+        "Community"
+      ]
+    }
+  ]
+}
