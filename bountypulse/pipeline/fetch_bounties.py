@@ -144,11 +144,111 @@ def fetch_github_bounties() -> tuple[list[dict[str, Any]], int]:
     return results, filtered
 
 
+def fetch_security_bounties(limit_each: int = 12) -> tuple[list[dict[str, Any]], int]:
+    """Fetch top verified Bugcrowd & Intigriti programs from daily bounty-targets-data."""
+    results: list[dict[str, Any]] = []
+    filtered = 0
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+    # 1. Bugcrowd managed programs with high verified max_payout
+    try:
+        u = "https://raw.githubusercontent.com/arkadiyt/bounty-targets-data/main/data/bugcrowd_data.json"
+        req = urllib.request.Request(u, headers={"User-Agent": "BountyPulse/1.0"})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            bc_items = json.loads(r.read().decode("utf-8"))
+        bc_paid = []
+        for it in bc_items:
+            payout = float(it.get("max_payout") or 0)
+            if payout < 5000 or not it.get("url"):
+                filtered += 1
+                continue
+            in_scope = len((it.get("targets") or {}).get("in_scope") or [])
+            bc_paid.append((payout, in_scope, it))
+        bc_paid.sort(key=lambda x: x[0], reverse=True)
+        for payout, in_scope, it in bc_paid[:limit_each]:
+            name = (it.get("name") or "").strip()
+            managed = bool(it.get("managed_by_bugcrowd"))
+            safe = it.get("safe_harbor") == "full"
+            tags = ["Security Bounty", f"{in_scope} targets"]
+            if safe:
+                tags.append("Full Safe Harbor")
+            results.append(
+                {
+                    "id": f"bugcrowd-{abs(hash(it['url'])) % 10**9}",
+                    "source": "Bugcrowd",
+                    "org": name.split(" - ")[0].replace(" Bug Bounty Program", "").strip()[:40],
+                    "title": f"[Up to ${payout:,.0f}] {name}",
+                    "amount_usd": payout,
+                    "token": "USD",
+                    "language": "Security / AppSec",
+                    "competition_count": max(1, in_scope),
+                    "competition_label": f"{in_scope} in-scope assets",
+                    "ev_usd": round(payout / 25.0, 1),
+                    "verified_payout": managed or safe,
+                    "is_fresh": True,
+                    "updated_at": today,
+                    "deadline_days": None,
+                    "url": it["url"],
+                    "tags": tags,
+                }
+            )
+    except Exception as exc:
+        sys.stderr.write(f"[warn] Bugcrowd fetch failed: {exc}\n")
+
+    # 2. Intigriti open programs with high verified max_bounty
+    try:
+        u = "https://raw.githubusercontent.com/arkadiyt/bounty-targets-data/main/data/intigriti_data.json"
+        req = urllib.request.Request(u, headers={"User-Agent": "BountyPulse/1.0"})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            ig_items = json.loads(r.read().decode("utf-8"))
+        ig_paid = []
+        for it in ig_items:
+            if (it.get("status") or "").lower() != "open":
+                filtered += 1
+                continue
+            mb = it.get("max_bounty") or {}
+            payout = float(mb.get("value") or 0)
+            currency = (mb.get("currency") or "USD").upper()
+            if payout < 5000 or not it.get("url"):
+                filtered += 1
+                continue
+            in_scope = len((it.get("targets") or {}).get("in_scope") or [])
+            ig_paid.append((payout, currency, in_scope, it))
+        ig_paid.sort(key=lambda x: x[0], reverse=True)
+        for payout, currency, in_scope, it in ig_paid[:limit_each]:
+            name = (it.get("name") or "").strip()
+            results.append(
+                {
+                    "id": f"intigriti-{it.get('id', abs(hash(it['url'])) % 10**9)}",
+                    "source": "Intigriti",
+                    "org": (it.get("company_handle") or name)[:40],
+                    "title": f"[Up to {currency} {payout:,.0f}] {name}",
+                    "amount_usd": payout,
+                    "token": currency,
+                    "language": "Security / AppSec",
+                    "competition_count": max(1, in_scope),
+                    "competition_label": f"{in_scope} in-scope assets",
+                    "ev_usd": round(payout / 25.0, 1),
+                    "verified_payout": True,
+                    "is_fresh": True,
+                    "updated_at": today,
+                    "deadline_days": None,
+                    "url": it["url"],
+                    "tags": ["Security Bounty", "Open Program", f"{in_scope} targets"],
+                }
+            )
+    except Exception as exc:
+        sys.stderr.write(f"[warn] Intigriti fetch failed: {exc}\n")
+
+    return results, filtered
+
+
 def main() -> None:
     st_items, st_filtered = fetch_superteam_bounties()
     gh_items, gh_filtered = fetch_github_bounties()
+    sec_items, sec_filtered = fetch_security_bounties(limit_each=10)
 
-    all_items = st_items + gh_items
+    all_items = st_items + gh_items + sec_items
     # Sort: verified first, then EV descending, then amount descending
     all_items.sort(key=lambda x: (x["verified_payout"], x["ev_usd"], x["amount_usd"]), reverse=True)
 
@@ -159,8 +259,8 @@ def main() -> None:
             "active_count": len(all_items),
             "verified_count": sum(1 for x in all_items if x["verified_payout"]),
             "total_pool_usd": round(total_pool, 2),
-            "spam_filtered_count": st_filtered + gh_filtered,
-            "sources": ["GitHub Verified", "Expensify Help Wanted", "Superteam Earn"],
+            "spam_filtered_count": st_filtered + gh_filtered + sec_filtered,
+            "sources": ["GitHub Verified", "Expensify Help Wanted", "Superteam Earn", "Bugcrowd", "Intigriti"],
         },
         "bounties": all_items,
     }
