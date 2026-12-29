@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="620" viewBox="0 0 1440 620" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" role="img" aria-label="Dual-Branch Cross-Modal Fusion &amp; Alignment Framework">
+<rect width="1440" height="620" fill="#FFFFFF"/>
+<defs id="defs">
+<marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><polygon points="0,1 9,5 0,9" fill="#1E1E1E"/></marker>
+<marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><polygon points="0,1 9,5 0,9" fill="#0B5CAD"/></marker>
+<marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><polygon points="0,1 9,5 0,9" fill="#1E7E34"/></marker>
+<marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><polygon points="0,1 9,5 0,9" fill="#C92A2A"/></marker>
+<marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><polygon points="0,1 9,5 0,9" fill="#0F6E77"/></marker>
+<marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><polygon points="0,1 9,5 0,9" fill="#B45309"/></marker>
+<marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><polygon points="0,1 9,5 0,9" fill="#1E1E1E"/></marker>
+<symbol id="dot" viewBox="0 0 10 10"><circle cx="5" cy="5" r="4"/></symbol>
+<symbol id="ic-browser" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18"/><circle cx="6.2" cy="6.8" r="0.9"/></symbol>
+<symbol id="ic-server" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6.4" rx="1.6"/><rect x="3" y="13.6" width="18" height="6.4" rx="1.6"/><path d="M6 7.2h2M6 16.8h2"/></symbol>
+<symbol id="ic-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.6 2.4 2.6 14.6 0 17c-2.6-2.4-2.6-14.6 0-17z"/></symbol>
+<symbol id="ic-route" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="2.2"/><circle cx="19" cy="6.5" r="2.2"/><circle cx="19" cy="17.5" r="2.2"/><path d="M7.2 12h3.6c2.4 0 3-2.2 3.8-4.2"/><path d="M10.8 12c2.4 0 3 2.2 3.8 4.2"/></symbol>
+<symbol id="ic-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.9"/><path stroke-width="3.6" d="M12 2.4v2.2M12 19.4v2.2M2.4 12h2.2M19.4 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></symbol>
+<symbol id="ic-toolbox" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7.4" width="18" height="12.6" rx="2"/><path d="M9 7.4V5.6A1.6 1.6 0 0 1 10.6 4h2.8A1.6 1.6 0 0 1 15 5.6v1.8"/><path d="M3 12.4h18"/></symbol>
+<symbol id="ic-table" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9.4 9v11M15 9v11"/></symbol>
+<symbol id="ic-database" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="2.9"/><path d="M5 6v12c0 1.6 3.1 2.9 7 2.9s7-1.3 7-2.9V6"/><path d="M5 12c0 1.6 3.1 2.9 7 2.9s7-1.3 7-2.9"/></symbol>
+<symbol id="ic-cache" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="2.8"/><ellipse cx="12" cy="12" rx="7" ry="2.8"/><ellipse cx="12" cy="18" rx="7" ry="2.8"/></symbol>
+<symbol id="ic-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 3 6 13.2h4.6L9.4 21l8-10.4h-4.8z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="ic-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4.6" y="10.6" width="14.8" height="9.8" rx="2"/><path d="M8 10.6V8a4 4 0 0 1 8 0v2.6"/><path d="M12 14.4v2.4"/></symbol>
+<symbol id="ic-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2 20 6v5.9c0 4.8-3.3 7.9-8 9.1c-4.7-1.2-8-4.3-8-9.1V6z"/><path d="M8.6 12.1 11.2 14.7 15.6 10.2"/></symbol>
+<symbol id="ic-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.4"/><path d="M12 7.4V12l3.4 2.2"/></symbol>
+<symbol id="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 12.6 9.6 17.8 19.6 6.6"/></symbol>
+<symbol id="ic-warn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4.2 20.8 19.4H3.2z"/><path d="M12 9.6v4.2"/><circle cx="12" cy="16.6" r="0.95" fill="currentColor" stroke="none"/></symbol>
+<symbol id="ic-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M4.6 20c0-4 3.3-6.4 7.4-6.4s7.4 2.4 7.4 6.4"/></symbol>
+<symbol id="ic-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3.2" width="14" height="17.6" rx="2"/><path d="M8.4 8h7.2M8.4 12h7.2M8.4 16h4.6"/></symbol>
+<symbol id="ic-terminal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.4" width="18" height="15.2" rx="2"/><path d="M7.6 10 10.4 12.4 7.6 14.8M13 15h3.6"/></symbol>
+<symbol id="ic-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.2h16v9.6H10.4L6 18.6v-3.8H4z"/></symbol>
+<symbol id="ic-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.4 3.6 8 12 12.6 20.4 8z"/><path d="M3.6 12.6 12 17.2l8.4-4.6"/></symbol>
+<symbol id="ic-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v13"/><path d="M6.6 12.4 12 17.8l5.4-5.4"/></symbol>
+<symbol id="ic-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V7"/><path d="M6.6 11.6 12 6.2l5.4 5.4"/></symbol>
+<symbol id="ic-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8 13.7 10.3 21.2 12 13.7 13.7 12 21.2 10.3 13.7 2.8 12 10.3 10.3z" fill="currentColor" stroke="none"/></symbol>
+</defs>
+<text x="24.0" y="38.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="22" font-weight="bold" text-anchor="start" fill="#111111" xml:space="preserve">Dual-Branch Cross-Modal Fusion &amp; Alignment Framework</text>
+<text x="1416.0" y="38.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="#475569" xml:space="preserve">SCI / CVPR / MICCAI General Template · Editable Vector SVG</text>
+<rect x="24.0" y="62.0" width="432.0" height="468.0" rx="10" fill="#EAF2FA" stroke="#1E1E1E" stroke-width="1.5"/>
+<rect x="24.0" y="62.0" width="432.0" height="46.0" rx="10" fill="#DCEAF7" stroke="#1E1E1E" stroke-width="1.2"/>
+<circle cx="46" cy="85" r="13" fill="#F59E0B" stroke="#1E1E1E" stroke-width="1.3"/>
+<text x="46.0" y="89.5" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#FFFFFF" xml:space="preserve">1</text>
+<use href="#ic-layers" x="66.0" y="74.0" width="22.0" height="22.0" style="color:#0B5CAD" stroke-width="1.7"/>
+<text x="96.0" y="90.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="16.5" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">Dual-Branch Encoders</text>
+<text x="442.0" y="90.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="end" fill="#475569" xml:space="preserve">Modality A + B</text>
+<rect x="40.0" y="128.0" width="400.0" height="168.0" rx="7" fill="#FFFFFF" stroke="#0B5CAD" stroke-width="1.1"/>
+<text x="52.0" y="152.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">Branch A: Spatial / Visual Encoder</text>
+<text x="428.0" y="152.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#475569" xml:space="preserve">ViT / ResNet</text>
+<text x="52.0" y="176.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333333" xml:space="preserve">Patch embedding + positional encoding</text>
+<text x="52.0" y="198.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333333" xml:space="preserve">Multi-scale hierarchical feature map</text>
+<text x="52.0" y="220.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333333" xml:space="preserve">Global &amp; regional token pooling</text>
+<text x="52.0" y="242.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333333" xml:space="preserve">Output tensor: F_v ∈ R^(N × d)</text>
+<rect x="40.0" y="318.0" width="400.0" height="192.0" rx="7" fill="#FFFFFF" stroke="#0F6E77" stroke-width="1.1"/>
+<text x="52.0" y="342.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">Branch B: Sequence / Semantic Encoder</text>
+<text x="428.0" y="342.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#475569" xml:space="preserve">Transformer</text>
+<text x="52.0" y="366.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333333" xml:space="preserve">Tokenized clinical / tabular / text stream</text>
+<text x="52.0" y="388.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333333" xml:space="preserve">Bidirectional self-attention layers</text>
+<text x="52.0" y="410.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333333" xml:space="preserve">Domain prompt prefix conditioning</text>
+<text x="52.0" y="432.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333333" xml:space="preserve">Output tensor: F_t ∈ R^(M × d)</text>
+<rect x="496.0" y="62.0" width="448.0" height="468.0" rx="10" fill="#FFF9F5" stroke="#1E1E1E" stroke-width="1.5"/>
+<rect x="496.0" y="62.0" width="448.0" height="46.0" rx="10" fill="#FDE2D2" stroke="#1E1E1E" stroke-width="1.2"/>
+<circle cx="518" cy="85" r="13" fill="#F59E0B" stroke="#1E1E1E" stroke-width="1.3"/>
+<text x="518.0" y="89.5" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#FFFFFF" xml:space="preserve">2</text>
+<use href="#ic-bolt" x="538.0" y="74.0" width="22.0" height="22.0" style="color:#B45309" stroke-width="1.7"/>
+<text x="568.0" y="90.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="16.5" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">Cross-Modal Fusion Core</text>
+<text x="930.0" y="90.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="end" fill="#475569" xml:space="preserve">Interaction</text>
+<rect x="512.0" y="128.0" width="416.0" height="118.0" rx="7" fill="#FFFFFF" stroke="#B45309" stroke-width="1.1"/>
+<text x="524.0" y="152.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">Bidirectional Cross-Attention</text>
+<text x="916.0" y="152.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#475569" xml:space="preserve">Multi-Head</text>
+<text x="524.0" y="176.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333333" xml:space="preserve">Visual queries attend to semantic keys/values</text>
+<text x="524.0" y="198.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333333" xml:space="preserve">Semantic queries refine salient spatial regions</text>
+<rect x="512.0" y="264.0" width="416.0" height="110.0" rx="7" fill="#FFFFFF" stroke="#B45309" stroke-width="1.1"/>
+<text x="524.0" y="288.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">Gated Residual Bottleneck</text>
+<text x="916.0" y="288.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#475569" xml:space="preserve">Adaptive</text>
+<text x="524.0" y="312.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333333" xml:space="preserve">Dynamic modality gate α ∈ [0, 1]</text>
+<text x="524.0" y="334.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333333" xml:space="preserve">Suppresses noisy or missing-modality channels</text>
+<rect x="512.0" y="392.0" width="416.0" height="118.0" rx="7" fill="#FFFFFF" stroke="#B45309" stroke-width="1.1"/>
+<text x="524.0" y="416.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">Fusion Equations</text>
+    <text x="524.00" y="446.00" font-size="13.50" xml:space="preserve">Attn: </text>
+    <text x="555.73" y="446.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">H</text>
+    <text x="565.99" y="446.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif"> = </text>
+    <text x="582.19" y="446.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">Softmax</text>
+    <text x="628.36" y="446.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif">(</text>
+    <text x="632.95" y="446.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">Q</text>
+    <text x="642.53" y="446.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif"> </text>
+    <text x="645.77" y="446.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">K</text>
+    <text x="654.68" y="441.41" font-size="9.99" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">T</text>
+    <text x="660.77" y="446.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif"> / </text>
+    <text x="672.52" y="446.00" font-size="13.67" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif">√</text>
+    <text x="680.86" y="446.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">d</text>
+    <line x1="676.35" y1="435.20" x2="688.42" y2="435.20" stroke="#111111" stroke-width="0.90" stroke-linecap="round"/>
+    <text x="688.96" y="446.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif">) </text>
+    <text x="696.79" y="446.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">V</text>
+    <text x="524.00" y="478.00" font-size="13.50" xml:space="preserve">Gate: </text>
+    <text x="560.99" y="478.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">Z</text>
+    <text x="569.23" y="478.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif"> = </text>
+    <text x="585.43" y="478.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">α</text>
+    <text x="592.99" y="478.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif"> ⊙ </text>
+    <text x="607.70" y="478.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">H</text>
+    <text x="617.96" y="481.51" font-size="9.99" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">v</text>
+    <text x="622.26" y="478.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif"> + (1 − </text>
+    <text x="666.00" y="478.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">α</text>
+    <text x="673.56" y="478.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif">) ⊙ </text>
+    <text x="692.86" y="478.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">H</text>
+    <text x="703.12" y="481.51" font-size="9.99" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">t</text>
+<rect x="984.0" y="62.0" width="432.0" height="468.0" rx="10" fill="#F1F9F1" stroke="#1E1E1E" stroke-width="1.5"/>
+<rect x="984.0" y="62.0" width="432.0" height="46.0" rx="10" fill="#D5E8D4" stroke="#1E1E1E" stroke-width="1.2"/>
+<circle cx="1006" cy="85" r="13" fill="#F59E0B" stroke="#1E1E1E" stroke-width="1.3"/>
+<text x="1006.0" y="89.5" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#FFFFFF" xml:space="preserve">3</text>
+<use href="#ic-table" x="1026.0" y="74.0" width="22.0" height="22.0" style="color:#1E7E34" stroke-width="1.7"/>
+<text x="1056.0" y="90.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="16.5" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">Dual-Head &amp; Joint Loss</text>
+<text x="1402.0" y="90.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12.5" font-weight="normal" text-anchor="end" fill="#475569" xml:space="preserve">Supervision</text>
+<rect x="1000.0" y="128.0" width="400.0" height="118.0" rx="7" fill="#FFFFFF" stroke="#1E7E34" stroke-width="1.1"/>
+<text x="1012.0" y="152.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">Task Prediction Head</text>
+<text x="1388.0" y="152.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#475569" xml:space="preserve">MLP / Dec</text>
+<text x="1012.0" y="176.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333333" xml:space="preserve">Classification, regression, or segmentation</text>
+<text x="1012.0" y="198.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333333" xml:space="preserve">Calibrated probability / mask output ŷ</text>
+<rect x="1000.0" y="264.0" width="400.0" height="110.0" rx="7" fill="#FFFFFF" stroke="#1E7E34" stroke-width="1.1"/>
+<text x="1012.0" y="288.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">Contrastive Alignment Head</text>
+<text x="1388.0" y="288.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#475569" xml:space="preserve">InfoNCE</text>
+<text x="1012.0" y="312.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333333" xml:space="preserve">Pulls matched (v, t) pairs in latent space</text>
+<text x="1012.0" y="334.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#333333" xml:space="preserve">Improves zero-shot &amp; cross-domain transfer</text>
+<rect x="1000.0" y="392.0" width="400.0" height="118.0" rx="7" fill="#FFFFFF" stroke="#1E7E34" stroke-width="1.1"/>
+<text x="1012.0" y="416.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="14.5" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">Total Training Objective</text>
+    <text x="1012.00" y="446.00" font-size="13.50" xml:space="preserve">Loss: </text>
+    <text x="1048.18" y="446.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">L</text>
+    <text x="1055.88" y="449.51" font-size="9.99" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">total</text>
+    <text x="1074.76" y="446.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif"> = </text>
+    <text x="1090.96" y="446.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">L</text>
+    <text x="1098.65" y="449.51" font-size="9.99" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">task</text>
+    <text x="1115.63" y="446.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif"> + </text>
+    <text x="1131.83" y="446.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">λ</text>
+    <text x="1138.58" y="449.51" font-size="9.99" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif">1</text>
+    <text x="1143.58" y="446.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif"> </text>
+    <text x="1146.82" y="446.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">L</text>
+    <text x="1154.51" y="449.51" font-size="9.99" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">align</text>
+    <text x="1175.39" y="446.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif"> + </text>
+    <text x="1191.59" y="446.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">λ</text>
+    <text x="1198.34" y="449.51" font-size="9.99" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif">2</text>
+    <text x="1203.34" y="446.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif"> </text>
+    <text x="1206.58" y="446.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">L</text>
+    <text x="1214.27" y="449.51" font-size="9.99" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">reg</text>
+    <text x="1012.00" y="478.00" font-size="13.50" xml:space="preserve">Balance: </text>
+    <text x="1068.57" y="478.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">λ</text>
+    <text x="1075.32" y="481.51" font-size="9.99" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif">1</text>
+    <text x="1080.31" y="478.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif"> = 0.2,  </text>
+    <text x="1122.97" y="478.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif" font-style="italic">λ</text>
+    <text x="1129.72" y="481.51" font-size="9.99" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif">2</text>
+    <text x="1134.71" y="478.00" font-size="13.50" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif"> = 10</text>
+    <text x="1164.41" y="473.41" font-size="9.99" xml:space="preserve" font-family="&apos;STIX Two Text&apos;, &apos;Times New Roman&apos;, Times, serif">-4</text>
+<line x1="456.0" y1="212.0" x2="494.0" y2="212.0" stroke="#1E1E1E" stroke-width="1.8" marker-end="url(#arr-ink)" stroke-linecap="round"/>
+<line x1="456.0" y1="412.0" x2="494.0" y2="412.0" stroke="#1E1E1E" stroke-width="1.8" marker-end="url(#arr-ink)" stroke-linecap="round"/>
+<line x1="944.0" y1="212.0" x2="982.0" y2="212.0" stroke="#1E1E1E" stroke-width="1.8" marker-end="url(#arr-ink)" stroke-linecap="round"/>
+<line x1="944.0" y1="322.0" x2="982.0" y2="322.0" stroke="#1E1E1E" stroke-width="1.8" marker-end="url(#arr-ink)" stroke-linecap="round"/>
+<rect x="24.0" y="550.0" width="1392.0" height="46.0" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
+<circle cx="48" cy="573" r="13" fill="#F59E0B" stroke="#1E1E1E" stroke-width="1.3"/>
+<text x="48.0" y="577.5" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#FFFFFF" xml:space="preserve">1</text>
+<text x="68.0" y="578.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#333333" xml:space="preserve">1–3 = Architecture stage</text>
+<line x1="260.0" y1="573.0" x2="306.0" y2="573.0" stroke="#1E1E1E" stroke-width="1.8" marker-end="url(#arr-ink)" stroke-linecap="round"/>
+<text x="318.0" y="578.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#333333" xml:space="preserve">Feature tensor flow</text>
+<text x="1400.0" y="578.0" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="#475569" xml:space="preserve">100% Vector SVG + STIX Math · Ready for IEEE / Springer / Elsevier / LaTeX</text>
+</svg>

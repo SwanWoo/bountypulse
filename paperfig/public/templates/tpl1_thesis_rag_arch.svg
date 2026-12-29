@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="816" viewBox="0 0 1240 816" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',Arial,sans-serif" role="img" aria-label="多智能体检索增强系统总体架构">
+<rect width="1240" height="816" fill="#FFFFFF"/>
+<defs id="defs">
+<marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><polygon points="0,1 9,5 0,9" fill="#1E1E1E"/></marker>
+<marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><polygon points="0,1 9,5 0,9" fill="#0B5CAD"/></marker>
+<marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><polygon points="0,1 9,5 0,9" fill="#1E7E34"/></marker>
+<marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><polygon points="0,1 9,5 0,9" fill="#C92A2A"/></marker>
+<marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><polygon points="0,1 9,5 0,9" fill="#0F6E77"/></marker>
+<marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><polygon points="0,1 9,5 0,9" fill="#B45309"/></marker>
+<marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><polygon points="0,1 9,5 0,9" fill="#1E1E1E"/></marker>
+<symbol id="dot" viewBox="0 0 10 10"><circle cx="5" cy="5" r="4"/></symbol>
+<symbol id="ic-browser" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18"/><circle cx="6.2" cy="6.8" r="0.9"/></symbol>
+<symbol id="ic-server" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6.4" rx="1.6"/><rect x="3" y="13.6" width="18" height="6.4" rx="1.6"/><path d="M6 7.2h2M6 16.8h2"/></symbol>
+<symbol id="ic-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.6 2.4 2.6 14.6 0 17c-2.6-2.4-2.6-14.6 0-17z"/></symbol>
+<symbol id="ic-route" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="2.2"/><circle cx="19" cy="6.5" r="2.2"/><circle cx="19" cy="17.5" r="2.2"/><path d="M7.2 12h3.6c2.4 0 3-2.2 3.8-4.2"/><path d="M10.8 12c2.4 0 3 2.2 3.8 4.2"/></symbol>
+<symbol id="ic-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.9"/><path stroke-width="3.6" d="M12 2.4v2.2M12 19.4v2.2M2.4 12h2.2M19.4 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></symbol>
+<symbol id="ic-toolbox" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7.4" width="18" height="12.6" rx="2"/><path d="M9 7.4V5.6A1.6 1.6 0 0 1 10.6 4h2.8A1.6 1.6 0 0 1 15 5.6v1.8"/><path d="M3 12.4h18"/></symbol>
+<symbol id="ic-table" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9.4 9v11M15 9v11"/></symbol>
+<symbol id="ic-database" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="2.9"/><path d="M5 6v12c0 1.6 3.1 2.9 7 2.9s7-1.3 7-2.9V6"/><path d="M5 12c0 1.6 3.1 2.9 7 2.9s7-1.3 7-2.9"/></symbol>
+<symbol id="ic-cache" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="2.8"/><ellipse cx="12" cy="12" rx="7" ry="2.8"/><ellipse cx="12" cy="18" rx="7" ry="2.8"/></symbol>
+<symbol id="ic-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 3 6 13.2h4.6L9.4 21l8-10.4h-4.8z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="ic-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4.6" y="10.6" width="14.8" height="9.8" rx="2"/><path d="M8 10.6V8a4 4 0 0 1 8 0v2.6"/><path d="M12 14.4v2.4"/></symbol>
+<symbol id="ic-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2 20 6v5.9c0 4.8-3.3 7.9-8 9.1c-4.7-1.2-8-4.3-8-9.1V6z"/><path d="M8.6 12.1 11.2 14.7 15.6 10.2"/></symbol>
+<symbol id="ic-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.4"/><path d="M12 7.4V12l3.4 2.2"/></symbol>
+<symbol id="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 12.6 9.6 17.8 19.6 6.6"/></symbol>
+<symbol id="ic-warn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4.2 20.8 19.4H3.2z"/><path d="M12 9.6v4.2"/><circle cx="12" cy="16.6" r="0.95" fill="currentColor" stroke="none"/></symbol>
+<symbol id="ic-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M4.6 20c0-4 3.3-6.4 7.4-6.4s7.4 2.4 7.4 6.4"/></symbol>
+<symbol id="ic-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3.2" width="14" height="17.6" rx="2"/><path d="M8.4 8h7.2M8.4 12h7.2M8.4 16h4.6"/></symbol>
+<symbol id="ic-terminal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.4" width="18" height="15.2" rx="2"/><path d="M7.6 10 10.4 12.4 7.6 14.8M13 15h3.6"/></symbol>
+<symbol id="ic-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.2h16v9.6H10.4L6 18.6v-3.8H4z"/></symbol>
+<symbol id="ic-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.4 3.6 8 12 12.6 20.4 8z"/><path d="M3.6 12.6 12 17.2l8.4-4.6"/></symbol>
+<symbol id="ic-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v13"/><path d="M6.6 12.4 12 17.8l5.4-5.4"/></symbol>
+<symbol id="ic-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V7"/><path d="M6.6 11.6 12 6.2l5.4 5.4"/></symbol>
+<symbol id="ic-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8 13.7 10.3 21.2 12 13.7 13.7 12 21.2 10.3 13.7 2.8 12 10.3 10.3z" fill="currentColor" stroke="none"/></symbol>
+</defs>
+<text x="40.0" y="44.0" font-family="'Times New Roman','Songti SC',serif" font-size="23" font-weight="bold" text-anchor="start" fill="#111111" xml:space="preserve">多智能体检索增强（RAG）系统总体分层架构图</text>
+<text x="1200.0" y="44.0" font-family="'Times New Roman','Songti SC',serif" font-size="13" font-weight="normal" text-anchor="end" fill="#475569" xml:space="preserve">①–④ = 请求穿层流向 · 虚线框 = 外部模型与知识旁路</text>
+<rect x="40.0" y="66.0" width="1160.0" height="68.0" rx="8" fill="#DCEAF7" stroke="#1E1E1E" stroke-width="1.4"/>
+<use href="#ic-user" x="58.0" y="84.0" width="24.0" height="24.0" style="color:#0B5CAD" stroke-width="1.8"/>
+<text x="92.0" y="106.0" font-family="'Times New Roman','Songti SC',serif" font-size="18" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">科研人员 / 业务终端用户</text>
+<text x="340.0" y="106.0" font-family="'Times New Roman','Songti SC',serif" font-size="14.5" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">Web / API 多端接入 · 统一身份认证与会话上下文保持</text>
+<rect x="40.0" y="156.0" width="1160.0" height="124.0" rx="9" fill="#EAF2FA" stroke="#1E1E1E" stroke-width="1.4"/>
+<rect x="40.0" y="156.0" width="6.0" height="124.0" rx="3" fill="#0B5CAD" stroke="#0B5CAD" stroke-width="0"/>
+<circle cx="66" cy="186" r="14" fill="#F59E0B" stroke="#1E1E1E" stroke-width="1.3"/>
+<text x="66.0" y="191.2" font-family="'Times New Roman','Songti SC',serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF" xml:space="preserve">1</text>
+<use href="#ic-browser" x="54.0" y="210.0" width="26.0" height="26.0" style="color:#0B5CAD" stroke-width="1.7"/>
+<text x="102" y="218.0" font-family="'Times New Roman','Songti SC',serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#1E1E1E" transform="rotate(-90 102 218.0)" xml:space="preserve">交互层</text>
+<text x="126" y="218.0" font-family="'Times New Roman','Songti SC',serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#475569" transform="rotate(-90 126 218.0)" xml:space="preserve">Web UI</text>
+<rect x="140.0" y="172.0" width="252.5" height="92.0" rx="7" fill="#FFFFFF" stroke="#8A94A6" stroke-width="1.0"/>
+<use href="#ic-chat" x="150.0" y="180.0" width="16.0" height="16.0" style="color:#0B5CAD" stroke-width="1.5"/>
+<text x="172.0" y="201.0" font-family="'Times New Roman','Songti SC',serif" font-size="17" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">多轮对话台</text>
+<text x="152.0" y="225.0" font-family="'Times New Roman','Songti SC',serif" font-size="15" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">流式 SSE 渲染</text>
+<text x="152.0" y="251.0" font-family="'Times New Roman','Songti SC',serif" font-size="15" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">引用溯源高亮</text>
+<rect x="404.5" y="172.0" width="252.5" height="92.0" rx="7" fill="#FFFFFF" stroke="#8A94A6" stroke-width="1.0"/>
+<use href="#ic-doc" x="414.5" y="180.0" width="16.0" height="16.0" style="color:#0B5CAD" stroke-width="1.5"/>
+<text x="436.5" y="201.0" font-family="'Times New Roman','Songti SC',serif" font-size="17" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">文档工作区</text>
+<text x="416.5" y="225.0" font-family="'Times New Roman','Songti SC',serif" font-size="15" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">PDF/Markdown 解析</text>
+<text x="416.5" y="251.0" font-family="'Times New Roman','Songti SC',serif" font-size="15" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">切片预览与标注</text>
+<rect x="669.0" y="172.0" width="252.5" height="92.0" rx="7" fill="#FFFFFF" stroke="#8A94A6" stroke-width="1.0"/>
+<use href="#ic-gear" x="679.0" y="180.0" width="16.0" height="16.0" style="color:#0B5CAD" stroke-width="1.5"/>
+<text x="701.0" y="201.0" font-family="'Times New Roman','Songti SC',serif" font-size="17" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">策略配置</text>
+<text x="681.0" y="225.0" font-family="'Times New Roman','Songti SC',serif" font-size="15" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">Top-k / 温度调控</text>
+<text x="681.0" y="251.0" font-family="'Times New Roman','Songti SC',serif" font-size="15" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">知识库范围切换</text>
+<rect x="933.5" y="172.0" width="252.5" height="92.0" rx="7" fill="#FFFFFF" stroke="#8A94A6" stroke-width="1.0"/>
+<use href="#ic-shield" x="943.5" y="180.0" width="16.0" height="16.0" style="color:#0B5CAD" stroke-width="1.5"/>
+<text x="965.5" y="201.0" font-family="'Times New Roman','Songti SC',serif" font-size="17" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">安全鉴权</text>
+<text x="945.5" y="225.0" font-family="'Times New Roman','Songti SC',serif" font-size="15" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">RBAC 角色控制</text>
+<text x="945.5" y="251.0" font-family="'Times New Roman','Songti SC',serif" font-size="15" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">Token 配额校验</text>
+<rect x="40.0" y="300.0" width="1160.0" height="124.0" rx="9" fill="#EFF9FA" stroke="#1E1E1E" stroke-width="1.4"/>
+<rect x="40.0" y="300.0" width="6.0" height="124.0" rx="3" fill="#0F6E77" stroke="#0F6E77" stroke-width="0"/>
+<circle cx="66" cy="330" r="14" fill="#F59E0B" stroke="#1E1E1E" stroke-width="1.3"/>
+<text x="66.0" y="335.2" font-family="'Times New Roman','Songti SC',serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF" xml:space="preserve">2</text>
+<use href="#ic-route" x="54.0" y="354.0" width="26.0" height="26.0" style="color:#0F6E77" stroke-width="1.7"/>
+<text x="102" y="362.0" font-family="'Times New Roman','Songti SC',serif" font-size="21" font-weight="bold" text-anchor="middle" fill="#1E1E1E" transform="rotate(-90 102 362.0)" xml:space="preserve">编排层</text>
+<text x="126" y="362.0" font-family="'Times New Roman','Songti SC',serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#475569" transform="rotate(-90 126 362.0)" xml:space="preserve">Agent</text>
+<rect x="140.0" y="316.0" width="252.5" height="92.0" rx="7" fill="#FFFFFF" stroke="#8A94A6" stroke-width="1.0"/>
+<use href="#ic-gear" x="150.0" y="324.0" width="16.0" height="16.0" style="color:#0F6E77" stroke-width="1.5"/>
+<text x="172.0" y="345.0" font-family="'Times New Roman','Songti SC',serif" font-size="17" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">意图路由</text>
+<text x="152.0" y="369.0" font-family="'Times New Roman','Songti SC',serif" font-size="15" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">查询改写与拆解</text>
+<text x="152.0" y="395.0" font-family="'Times New Roman','Songti SC',serif" font-size="15" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">多任务并发分发</text>
+<rect x="404.5" y="316.0" width="252.5" height="92.0" rx="7" fill="#FFFFFF" stroke="#8A94A6" stroke-width="1.0"/>
+<use href="#ic-layers" x="414.5" y="324.0" width="16.0" height="16.0" style="color:#0F6E77" stroke-width="1.5"/>
+<text x="436.5" y="345.0" font-family="'Times New Roman','Songti SC',serif" font-size="17" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">混合检索</text>
+<text x="416.5" y="369.0" font-family="'Times New Roman','Songti SC',serif" font-size="15" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">BM25 + 稠密向量</text>
+<text x="416.5" y="395.0" font-family="'Times New Roman','Songti SC',serif" font-size="15" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">RRF 倒排融合</text>
+<rect x="669.0" y="316.0" width="252.5" height="92.0" rx="7" fill="#FFFFFF" stroke="#8A94A6" stroke-width="1.0"/>
+<use href="#ic-check" x="679.0" y="324.0" width="16.0" height="16.0" style="color:#0F6E77" stroke-width="1.5"/>
+<text x="701.0" y="345.0" font-family="'Times New Roman','Songti SC',serif" font-size="17" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">重排校验</text>
+<text x="681.0" y="369.0" font-family="'Times New Roman','Songti SC',serif" font-size="15" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">Cross-Encoder 精排</text>
+<text x="681.0" y="395.0" font-family="'Times New Roman','Songti SC',serif" font-size="15" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">幻觉一致性检测</text>
+<rect x="933.5" y="316.0" width="252.5" height="92.0" rx="7" fill="#FFFFFF" stroke="#8A94A6" stroke-width="1.0"/>
+<use href="#ic-clock" x="943.5" y="324.0" width="16.0" height="16.0" style="color:#0F6E77" stroke-width="1.5"/>
+<text x="965.5" y="345.0" font-family="'Times New Roman','Songti SC',serif" font-size="17" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">状态记忆</text>
+<text x="945.5" y="369.0" font-family="'Times New Roman','Songti SC',serif" font-size="15" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">短期工作记忆</text>
+<text x="945.5" y="395.0" font-family="'Times New Roman','Songti SC',serif" font-size="15" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">长时摘要压缩</text>
+<rect x="40.0" y="444.0" width="840.0" height="124.0" rx="9" fill="#F1F9F1" stroke="#1E1E1E" stroke-width="1.4"/>
+<rect x="40.0" y="444.0" width="6.0" height="124.0" rx="3" fill="#1E7E34" stroke="#1E7E34" stroke-width="0"/>
+<circle cx="66" cy="474" r="14" fill="#F59E0B" stroke="#1E1E1E" stroke-width="1.3"/>
+<text x="66.0" y="479.2" font-family="'Times New Roman','Songti SC',serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF" xml:space="preserve">3</text>
+<use href="#ic-server" x="54.0" y="498.0" width="26.0" height="26.0" style="color:#1E7E34" stroke-width="1.7"/>
+<text x="102" y="506.0" font-family="'Times New Roman','Songti SC',serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1E1E1E" transform="rotate(-90 102 506.0)" xml:space="preserve">服务层</text>
+<text x="126" y="506.0" font-family="'Times New Roman','Songti SC',serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#475569" transform="rotate(-90 126 506.0)" xml:space="preserve">MicroSvc</text>
+<rect x="140.0" y="460.0" width="234.0" height="92.0" rx="7" fill="#FFFFFF" stroke="#8A94A6" stroke-width="1.0"/>
+<use href="#ic-doc" x="150.0" y="468.0" width="16.0" height="16.0" style="color:#1E7E34" stroke-width="1.5"/>
+<text x="172.0" y="489.0" font-family="'Times New Roman','Songti SC',serif" font-size="16.5" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">文档索引服务</text>
+<text x="152.0" y="513.0" font-family="'Times New Roman','Songti SC',serif" font-size="14.5" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">版面识别与语义分块</text>
+<text x="152.0" y="539.0" font-family="'Times New Roman','Songti SC',serif" font-size="14.5" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">增量向量化入库</text>
+<rect x="386.0" y="460.0" width="234.0" height="92.0" rx="7" fill="#FFFFFF" stroke="#8A94A6" stroke-width="1.0"/>
+<use href="#ic-bolt" x="396.0" y="468.0" width="16.0" height="16.0" style="color:#1E7E34" stroke-width="1.5"/>
+<text x="418.0" y="489.0" font-family="'Times New Roman','Songti SC',serif" font-size="16.5" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">工具调用引擎</text>
+<text x="398.0" y="513.0" font-family="'Times New Roman','Songti SC',serif" font-size="14.5" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">沙箱函数执行</text>
+<text x="398.0" y="539.0" font-family="'Times New Roman','Songti SC',serif" font-size="14.5" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">超时熔断与重试</text>
+<rect x="632.0" y="460.0" width="234.0" height="92.0" rx="7" fill="#FFFFFF" stroke="#8A94A6" stroke-width="1.0"/>
+<use href="#ic-table" x="642.0" y="468.0" width="16.0" height="16.0" style="color:#1E7E34" stroke-width="1.5"/>
+<text x="664.0" y="489.0" font-family="'Times New Roman','Songti SC',serif" font-size="16.5" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">评测审计服务</text>
+<text x="644.0" y="513.0" font-family="'Times New Roman','Songti SC',serif" font-size="14.5" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">召回率 / 延迟监控</text>
+<text x="644.0" y="539.0" font-family="'Times New Roman','Songti SC',serif" font-size="14.5" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">全链路 Trace 日志</text>
+<rect x="40.0" y="588.0" width="840.0" height="124.0" rx="9" fill="#F8F9FA" stroke="#1E1E1E" stroke-width="1.4"/>
+<rect x="40.0" y="588.0" width="6.0" height="124.0" rx="3" fill="#1E1E1E" stroke="#1E1E1E" stroke-width="0"/>
+<circle cx="66" cy="618" r="14" fill="#F59E0B" stroke="#1E1E1E" stroke-width="1.3"/>
+<text x="66.0" y="623.2" font-family="'Times New Roman','Songti SC',serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF" xml:space="preserve">4</text>
+<use href="#ic-database" x="54.0" y="642.0" width="26.0" height="26.0" style="color:#1E1E1E" stroke-width="1.7"/>
+<text x="102" y="650.0" font-family="'Times New Roman','Songti SC',serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1E1E1E" transform="rotate(-90 102 650.0)" xml:space="preserve">数据层</text>
+<text x="126" y="650.0" font-family="'Times New Roman','Songti SC',serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#475569" transform="rotate(-90 126 650.0)" xml:space="preserve">Storage</text>
+<rect x="140.0" y="604.0" width="234.0" height="92.0" rx="7" fill="#FFFFFF" stroke="#8A94A6" stroke-width="1.0"/>
+<use href="#ic-database" x="150.0" y="612.0" width="16.0" height="16.0" style="color:#1E1E1E" stroke-width="1.5"/>
+<text x="172.0" y="633.0" font-family="'Times New Roman','Songti SC',serif" font-size="16.5" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">向量数据库</text>
+<text x="152.0" y="657.0" font-family="'Times New Roman','Songti SC',serif" font-size="14.5" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">HNSW 近似检索</text>
+<text x="152.0" y="683.0" font-family="'Times New Roman','Songti SC',serif" font-size="14.5" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">元数据过滤索引</text>
+<rect x="386.0" y="604.0" width="234.0" height="92.0" rx="7" fill="#FFFFFF" stroke="#8A94A6" stroke-width="1.0"/>
+<use href="#ic-cache" x="396.0" y="612.0" width="16.0" height="16.0" style="color:#1E1E1E" stroke-width="1.5"/>
+<text x="418.0" y="633.0" font-family="'Times New Roman','Songti SC',serif" font-size="16.5" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">关系与缓存</text>
+<text x="398.0" y="657.0" font-family="'Times New Roman','Songti SC',serif" font-size="14.5" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">PostgreSQL 业务库</text>
+<text x="398.0" y="683.0" font-family="'Times New Roman','Songti SC',serif" font-size="14.5" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">Redis 会话热缓存</text>
+<rect x="632.0" y="604.0" width="234.0" height="92.0" rx="7" fill="#FFFFFF" stroke="#8A94A6" stroke-width="1.0"/>
+<use href="#ic-toolbox" x="642.0" y="612.0" width="16.0" height="16.0" style="color:#1E1E1E" stroke-width="1.5"/>
+<text x="664.0" y="633.0" font-family="'Times New Roman','Songti SC',serif" font-size="16.5" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">对象存储</text>
+<text x="644.0" y="657.0" font-family="'Times New Roman','Songti SC',serif" font-size="14.5" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">原始文献与快照</text>
+<text x="644.0" y="683.0" font-family="'Times New Roman','Songti SC',serif" font-size="14.5" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">版本化归档管理</text>
+<rect x="900.0" y="444.0" width="300.0" height="268.0" rx="9" fill="#FDE2D2" stroke="#B45309" stroke-width="1.5" stroke-dasharray="6,4"/>
+<text x="916.0" y="472.0" font-family="'Times New Roman','Songti SC',serif" font-size="17" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">外部模型推理网关</text>
+<text x="916.0" y="492.0" font-family="'Times New Roman','Songti SC',serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">LLM / Embedding API</text>
+<rect x="914.0" y="508.0" width="272.0" height="90.0" rx="7" fill="#FFFFFF" stroke="#8A94A6" stroke-width="1.0"/>
+<use href="#ic-spark" x="924.0" y="516.0" width="16.0" height="16.0" style="color:#B45309" stroke-width="1.5"/>
+<text x="946.0" y="537.0" font-family="'Times New Roman','Songti SC',serif" font-size="16" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">大语言模型池</text>
+<text x="926.0" y="561.0" font-family="'Times New Roman','Songti SC',serif" font-size="14" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">推理生成与函数调用</text>
+<text x="926.0" y="587.0" font-family="'Times New Roman','Songti SC',serif" font-size="14" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">多供应商容灾路由</text>
+<rect x="914.0" y="612.0" width="272.0" height="90.0" rx="7" fill="#FFFFFF" stroke="#8A94A6" stroke-width="1.0"/>
+<use href="#ic-layers" x="924.0" y="620.0" width="16.0" height="16.0" style="color:#B45309" stroke-width="1.5"/>
+<text x="946.0" y="641.0" font-family="'Times New Roman','Songti SC',serif" font-size="16" font-weight="bold" text-anchor="start" fill="#1E1E1E" xml:space="preserve">嵌入与重排模型</text>
+<text x="926.0" y="665.0" font-family="'Times New Roman','Songti SC',serif" font-size="14" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">高维语义向量编码</text>
+<text x="926.0" y="691.0" font-family="'Times New Roman','Songti SC',serif" font-size="14" font-weight="normal" text-anchor="start" fill="#475569" xml:space="preserve">低延迟批量推理</text>
+<line x1="320.0" y1="134.0" x2="320.0" y2="154.0" stroke="#1E1E1E" stroke-width="1.8" marker-end="url(#arr-ink)" stroke-linecap="round"/>
+<line x1="320.0" y1="280.0" x2="320.0" y2="298.0" stroke="#1E1E1E" stroke-width="1.8" marker-end="url(#arr-ink)" stroke-linecap="round"/>
+<line x1="320.0" y1="424.0" x2="320.0" y2="442.0" stroke="#1E1E1E" stroke-width="1.8" marker-end="url(#arr-ink)" stroke-linecap="round"/>
+<line x1="320.0" y1="568.0" x2="320.0" y2="586.0" stroke="#1E1E1E" stroke-width="1.8" marker-end="url(#arr-ink)" stroke-linecap="round"/>
+<line x1="620.0" y1="134.0" x2="620.0" y2="154.0" stroke="#1E1E1E" stroke-width="1.8" marker-end="url(#arr-ink)" stroke-linecap="round"/>
+<line x1="620.0" y1="280.0" x2="620.0" y2="298.0" stroke="#1E1E1E" stroke-width="1.8" marker-end="url(#arr-ink)" stroke-linecap="round"/>
+<line x1="620.0" y1="424.0" x2="620.0" y2="442.0" stroke="#1E1E1E" stroke-width="1.8" marker-end="url(#arr-ink)" stroke-linecap="round"/>
+<line x1="620.0" y1="568.0" x2="620.0" y2="586.0" stroke="#1E1E1E" stroke-width="1.8" marker-end="url(#arr-ink)" stroke-linecap="round"/>
+<line x1="880.0" y1="506.0" x2="898.0" y2="506.0" stroke="#B45309" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arr-ink)" stroke-linecap="round"/>
+<line x1="900.0" y1="650.0" x2="882.0" y2="650.0" stroke="#B45309" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arr-ink)" stroke-linecap="round"/>
+<rect x="40.0" y="734.0" width="1160.0" height="56.0" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
+<text x="58.0" y="767.0" font-family="'Times New Roman','Songti SC',serif" font-size="14" font-weight="normal" text-anchor="start" fill="#333333" xml:space="preserve">排版规格：14.5 cm 中文硕博论文标准幅宽 · 宋体 + Times New Roman · 全矢量可编辑（支持 Visio / AI / LaTeX / Word 无损导入）</text>
+</svg>
