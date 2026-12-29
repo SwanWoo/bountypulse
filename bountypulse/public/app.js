@@ -18,7 +18,53 @@ const els = {
   stack: document.getElementById('sub-stack'),
   subBtn: document.getElementById('sub-btn'),
   subStatus: document.getElementById('sub-status'),
+  payModal: document.getElementById('pay-modal'),
+  payModalClose: document.getElementById('pay-modal-close'),
+  payRemarkEmail: document.getElementById('pay-remark-email'),
+  copyRemarkBtn: document.getElementById('copy-remark-btn'),
+  payDoneBtn: document.getElementById('pay-done-btn'),
+  altCheckoutLink: document.getElementById('alt-checkout-link'),
+  payModalFeedback: document.getElementById('pay-modal-feedback'),
 };
+
+function openPayModal(email, checkoutUrl) {
+  els.payRemarkEmail.textContent = email;
+  els.payModalFeedback.textContent = '';
+  if (checkoutUrl) {
+    els.altCheckoutLink.href = checkoutUrl;
+    els.altCheckoutLink.hidden = false;
+  } else {
+    els.altCheckoutLink.hidden = true;
+  }
+  els.payModal.hidden = false;
+}
+
+function closePayModal() {
+  els.payModal.hidden = true;
+}
+
+els.payModalClose.addEventListener('click', closePayModal);
+els.payModal.addEventListener('click', (e) => {
+  if (e.target === els.payModal) closePayModal();
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && !els.payModal.hidden) closePayModal();
+});
+
+els.copyRemarkBtn.addEventListener('click', async () => {
+  const txt = els.payRemarkEmail.textContent.trim();
+  try {
+    await navigator.clipboard.writeText(txt);
+    els.copyRemarkBtn.textContent = '已复制 ✓';
+    setTimeout(() => { els.copyRemarkBtn.textContent = '复制'; }, 1800);
+  } catch {
+    els.payModalFeedback.textContent = '请手动复制上方邮箱：' + txt;
+  }
+});
+
+els.payDoneBtn.addEventListener('click', () => {
+  els.payModalFeedback.textContent = '✓ 已登记！核对微信备注邮箱后将立刻向 ' + els.payRemarkEmail.textContent + ' 开通 Pro 通道。';
+});
 
 function fmtMoney(n) {
   return '$' + Number(n || 0).toLocaleString('en-US', { maximumFractionDigits: 0 });
@@ -130,15 +176,8 @@ els.form.addEventListener('submit', async (e) => {
     });
     const out = await res.json();
     if (!res.ok) throw new Error(out.error || 'Request failed');
-    els.subStatus.textContent = out.checkout_url
-      ? 'Seat reserved! Redirecting to checkout...'
-      : '✓ You are on the Pro Sniper list! Alerts & checkout link will be sent to ' + email;
-    if (out.checkout_url) {
-      window.location.href = out.checkout_url;
-    } else {
-      els.email.value = '';
-      els.stack.value = '';
-    }
+    els.subStatus.textContent = '✓ 已登记邮箱 ' + email + '，请在弹窗中完成微信扫码付款。';
+    openPayModal(email, out.checkout_url || null);
   } catch (err) {
     els.subStatus.textContent = 'Could not submit: ' + err.message;
   } finally {

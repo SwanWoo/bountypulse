@@ -140,9 +140,9 @@
           </div>
 
           <div class="price-card price-card-pro">
-            <div class="price-tier">Pro Sniper <span class="badge-pro">EARLY ACCESS</span></div>
-            <div class="price-amount">$19<span>/mo</span></div>
-            <p class="price-desc">Win ONE $250 bounty and Pro pays for itself for an entire year.</p>
+            <div class="price-tier">Pro Sniper <span class="badge-pro">EARLY BIRD · 早鸟价</span></div>
+            <div class="price-amount">¥49<span>/月 · $19/mo</span></div>
+            <p class="price-desc">Win ONE $250 bounty and Pro pays for itself for 3+ years. 抢中一单 $250 赏金即回本。</p>
             <ul class="price-list">
               <li><strong>30-second</strong> Expensify &amp; GitHub sniper alerts</li>
               <li>Discord, Telegram, Email &amp; Webhook delivery</li>
@@ -151,9 +151,9 @@
             </ul>
 
             <form id="subscribe-form" class="subscribe-form">
-              <input id="sub-email" type="email" required placeholder="you@domain.com" />
+              <input id="sub-email" type="email" required placeholder="you@domain.com (用于接收推送与开通)" />
               <input id="sub-stack" type="text" placeholder="Preferred stack (e.g. TypeScript, Python, Rust)" />
-              <button type="submit" class="btn btn-primary" id="sub-btn">Join Pro Sniper ($19/mo)</button>
+              <button type="submit" class="btn btn-primary" id="sub-btn">微信扫码开通 Pro (¥49/月)</button>
               <p id="sub-status" class="sub-status" aria-live="polite"></p>
             </form>
           </div>
@@ -168,6 +168,38 @@
       <span>Powered by live GitHub &amp; Superteam Earn verification</span>
     </div>
   </footer>
+
+  <!-- WeChat Pay Checkout Modal -->
+  <div id="pay-modal" class="modal-backdrop" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="pay-modal-title">
+      <button type="button" id="pay-modal-close" class="modal-close" aria-label="Close">&times;</button>
+      <div class="modal-badge">微信安全收款 · WeChat Pay</div>
+      <h3 id="pay-modal-title">扫码支付 ¥49 开通 Pro Sniper</h3>
+      <p class="modal-sub">付款时请在备注栏填入你的接收邮箱，确认后立即开通 30 秒实时赏金狙击推送。</p>
+
+      <div class="qr-frame">
+        <img src="assets/wechat-pay.jpg" alt="SwanWoo 微信支付收款码" />
+      </div>
+
+      <div class="remark-box">
+        <span class="remark-label">付款备注邮箱：</span>
+        <code id="pay-remark-email">you@domain.com</code>
+        <button type="button" id="copy-remark-btn" class="btn btn-secondary btn-sm">复制</button>
+      </div>
+
+      <ol class="pay-steps">
+        <li>打开微信「扫一扫」扫描上方二维码，支付 <strong>¥49</strong>（早鸟月费）。</li>
+        <li>在转账备注中粘贴你的邮箱，便于系统核对开通。</li>
+        <li>支付完成后点击下方确认按钮，我们将在第一时间向该邮箱发送 Pro 专属实时推送通道。</li>
+      </ol>
+
+      <div class="modal-actions">
+        <button type="button" id="pay-done-btn" class="btn btn-primary">我已完成扫码付款 ✓</button>
+        <a id="alt-checkout-link" class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer" hidden>Pay with PayPal / Card ↗</a>
+      </div>
+      <p id="pay-modal-feedback" class="sub-status" aria-live="polite"></p>
+    </div>
+  </div>
 
   <script src="app.js" type="module"></script>
 </body>
